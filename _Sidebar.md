@@ -2,7 +2,7 @@
 # Github
 ***
 
-[[Workflow]]
-[[Labels]]
-[[Naming]]
-[[Github templates]]
+- [[Workflow]]
+- [[Labels]]
+- [[Naming]]
+- [[Github templates]]
