@@ -1,1 +1,1 @@
-# Welcome to the kidsakoder-no-app wiki!
+# Welcome to the kidsakoder wiki!
