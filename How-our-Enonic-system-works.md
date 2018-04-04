@@ -8,3 +8,6 @@ Currently we only support generation of one `main.css` file with `src/main/resou
 
 ## React
 It is also possible to create multiple React apps. This works by creating app entry points matching `src/main/resources/assets/js/apps/{name}.js`. They will then be converted to separated React apps in `build/resources/main/assets/js/apps/{name}.min.js` and can then be included inside the HTML through a `<script src=".../assets/js/apps/{name}.min.js>`-tag below the app container with `<div id="{name}"></div>`.
+
+### React portals
+Sometimes it is important for parts to communicate with other parts. We have solved this by using React portals that will mount children to any element in the DOM.
