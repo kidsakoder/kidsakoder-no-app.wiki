@@ -11,5 +11,5 @@
 
 - [[Workflow]]
 - [[Labels]]
-- [[Naming]]
-- [[Github templates]]
+- [[Naming conventions]]
+- [[Issues and Pull Requests]]
