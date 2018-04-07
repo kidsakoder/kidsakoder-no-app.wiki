@@ -5,6 +5,7 @@
 - [[Get up and running]]
 - [[How our Enonic system works]]
 - [[Folder structure]]
+- [[Responsive design]]
 
 # Github
 
